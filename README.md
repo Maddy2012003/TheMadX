@@ -10,7 +10,7 @@
 
 ## About Me
 
-I'm **Madhusudan KS**, a Technical Engineer ** with a background in Artificial Intelligence and Data Science.
+I'm **Madhusudan**, a Technical Engineer  with a background in Artificial Intelligence and Data Science.
 
 I'm currently expanding my expertise in **Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI and intelligent automation**.
 
