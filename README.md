@@ -1,7 +1,4 @@
-# TheMadX
-
-
-# Madhusudan KS
+# Madhusudan
 
 **GenAI Developer · LLM Engineer · Agentic AI · AI Automation**
 
@@ -13,14 +10,13 @@
 
 ## About Me
 
-I'm **Madhusudan KS**, a Technical Engineer at **BETSOL** with a background in Artificial Intelligence and Data Science.
+I'm **Madhusudan KS**, a Technical Engineer ** with a background in Artificial Intelligence and Data Science.
 
 I'm currently expanding my expertise in **Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI and intelligent automation**.
 
 My goal is to build practical AI-powered applications that solve real-world problems by combining Python, LLMs, APIs, automation and modern AI architectures.
 
 - 🎓 B.Tech in Artificial Intelligence & Data Science (2020–2024)
-- 💻 Technical Engineer at BETSOL
 - 🤖 Exploring Generative AI and LLM application development
 - 🧠 Learning Agentic AI, AI agents and tool calling
 - 🔎 Building knowledge-based applications using RAG
@@ -86,15 +82,23 @@ Explore my repositories, experiments and development work.
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Maddy2012003&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maddy2012003&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Maddy2012003&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maddy2012003&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Maddy2012003&theme=tokyonight&hide_border=true" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=Maddy2012003&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Maddy2012003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" width="100%" />
 </p>
 
 ---
